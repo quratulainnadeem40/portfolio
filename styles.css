@@ -142,6 +142,9 @@ button, input, textarea { font: inherit; }
 .project-card { overflow: hidden; }
 .project-preview { height: 250px; position: relative; overflow: hidden; border-bottom: 1px solid var(--border); background: linear-gradient(145deg, #152c50, #0b1222); }
 .project-content { padding: 28px; }
+.project-title-row { display: flex; align-items: center; gap: 12px; margin-top: 12px; }
+.project-app-icon { width: 56px; height: 56px; flex: 0 0 56px; border: 1px solid var(--border); border-radius: 14px; object-fit: cover; }
+.project-title-row h3 { margin: 0; }
 .project-content h3 { margin-top: 12px; font-size: 28px; }
 .project-content > p { min-height: 72px; }
 .project-content .detail-list { min-height: 150px; }
